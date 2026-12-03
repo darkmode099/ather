@@ -32,7 +32,7 @@
     "iconImg": "",
     "icon": "gem",
     "accent": "from-rose-500 to-red-700",
-    "apkUrl": "https://github.com/darkmode099/ather/releases/download/yaqoot-v1.5/app-release.apk",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/1.5/app-release.apk",
     "description": "تطبيق أنيق لإدارة المهام اليومية والأسبوعية بنظام أولويات واضح وتنبيهات تذكيرية، مع تبويب مخصص لمنجزات اليوم ورسم بياني لإنجازات الأسبوع.",
     "features": [
       "إضافة المهام اليومية مع الأولوية ووقت التذكير",
