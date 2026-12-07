@@ -1,0 +1,32 @@
+{
+  "deutsch-academy": {
+    "name": "Deutsch Academy",
+    "version": "2.2",
+    "notes": "إضافة قائمة منصة أثر الموحدة، التبديل بين الوضع الداكن والفاتح، نظام الدعم، وفحص التحديثات التلقائي.",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/2.2/app-release.apk"
+  },
+  "berliner": {
+    "name": "BERLINER",
+    "version": "1.001",
+    "notes": "ربط استضافة Cloudflare الجديدة، إضافة قائمة الإعدادات والدعم ومنصات أثر، ونظام التحديث التلقائي.",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/1.001/app-release.apk"
+  },
+  "nawah": {
+    "name": "نَواة (Nawah)",
+    "version": "1.2",
+    "notes": "إضافة قائمة الإعدادات والدعم، التبديل بين الوضع الفاتح والداكن، روابط منصاتنا، وفحص التحديثات التلقائي.",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/1.2/app-release.apk"
+  },
+  "sirr": {
+    "name": "سِرّ (Secret)",
+    "version": "1.01",
+    "notes": "إضافة قائمة الإعدادات والدعم، الوضع الفاتح والداكن، تطبيقات ومواقع منصة أثر، وفحص التحديثات التلقائي.",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/1.01/app-release.apk"
+  },
+  "tafawwoq": {
+    "name": "تَفَوُّق (السادس العلمي)",
+    "version": "1.0",
+    "notes": "الإصدار الرسمي الأول لتطبيق تفوق للسادس العلمي.",
+    "apkUrl": "https://github.com/darkmode099/ather/releases/download/1.0/app-release.apk"
+  }
+}
